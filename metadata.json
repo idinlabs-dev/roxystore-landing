@@ -1,0 +1,6 @@
+{
+  "name": "RoxyStore — Produk Digital Praktis untuk UMKM, Seller & Affiliate",
+  "description": "Katalog template, kalkulator HPP, dokumen SOP, sistem Notion, dan e-book taktis siap pakai untuk UMKM, seller marketplace, dan affiliate Indonesia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
