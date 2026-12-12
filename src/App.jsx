@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import Header from './components/Header';
 import HeroSection from './components/HeroSection';
+import BannerPromo from './components/BannerPromo';
 import FeaturedCategories from './components/FeaturedCategories';
 import NewReleases from './components/NewReleases';
 import Bestsellers from './components/Bestsellers';
@@ -43,7 +44,7 @@ export default function App() {
       <main>
         {route.page === 'produk' && <AllProducts />}
         {route.page === 'tentang' && <About />}
-        {route.page === 'beranda' && <><HeroSection /><FeaturedCategories /><NewReleases /><Bestsellers /><Testimonials /><CallToAction /></>}
+        {route.page === 'beranda' && <><HeroSection /><BannerPromo /><FeaturedCategories /><NewReleases /><Bestsellers /><Testimonials /><CallToAction /></>}
       </main>
       <Footer />
     </>
