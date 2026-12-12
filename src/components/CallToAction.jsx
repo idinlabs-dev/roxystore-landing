@@ -1,1 +1,1 @@
-export default function CallToAction(){return <section className="cta"><h2>Siap bikin jualanmu lebih rapi?</h2><p>Mulai dari satu produk yang paling dekat dengan masalahmu hari ini. Checkout lewat Lynk.id, tanpa ribet.</p><a href="#produk">Pilih Produk Sekarang</a></section>}
+export default function CallToAction(){return <section className="cta"><h2>Siap bikin jualanmu lebih rapi?</h2><p>Mulai dari satu produk yang paling dekat dengan masalahmu hari ini. Checkout lewat Lynk.id, tanpa ribet.</p><a href="#/produk">Pilih Produk Sekarang</a></section>}
