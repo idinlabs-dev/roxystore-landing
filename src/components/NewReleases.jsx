@@ -1,0 +1,3 @@
+import {useRef} from 'react';import {products} from '../data/products';import ProductCard from './ProductCard';
+export default function NewReleases(){const ref=useRef(null);const scroll=d=>ref.current?.scrollBy({left:d*340,behavior:'smooth'});
+return <section id="produk" className="section tint"><div className="section-head"><div><h2>Rilis Terbaru</h2><p className="sub">Produk terbaru RoxyStore, geser untuk lihat semua 10 produk.</p></div><div className="arrows"><button onClick={()=>scroll(-1)} aria-label="Sebelumnya">‹</button><button onClick={()=>scroll(1)} aria-label="Berikutnya">›</button></div></div><div className="carousel" ref={ref}>{products.map(p=><ProductCard key={p.id} p={p}/>)}</div></section>}

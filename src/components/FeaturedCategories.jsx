@@ -1,0 +1,2 @@
+import {categories} from '../data/products';
+export default function FeaturedCategories(){return <section id="kategori" className="section"><h2>Kategori Produk Digital</h2><p className="sub">Empat rute masalah pengusaha, satu toko. Klik kategori untuk langsung ke katalog.</p><div className="cat-grid">{categories.map(c=><article key={c.name} className="cat-card"><div className="cat-icon">{c.icon}</div><h3>{c.name}</h3><p>{c.desc}</p><a href="#produk">Jelajahi</a></article>)}</div></section>}
