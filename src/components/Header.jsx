@@ -10,7 +10,7 @@ export default function Header({ page = 'beranda' }) {
       <nav className={open ? 'open' : undefined} aria-label="Navigasi utama">
         <a className={active('beranda')} href="#beranda" onClick={close}>Beranda</a>
         <a className={active('produk')} href="#/produk" onClick={close}>Produk</a>
-        <a href="#kategori" onClick={close}>Kategori</a>
+        <a href="#kat-konten-affiliate" onClick={close}>Kategori</a>
         <a className={active('tentang')} href="#/tentang" onClick={close}>Tentang</a>
       </nav>
       <a className="header-cta" href="#/produk">Lihat Produk</a>
