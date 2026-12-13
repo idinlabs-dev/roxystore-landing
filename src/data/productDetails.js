@@ -3,6 +3,31 @@
 // tanpa angka penjualan, tanpa klaim omzet. RoxyStore belum punya pembeli;
 // yang dijual adalah isi dan alat kerjanya, hasil tetap dari eksekusi pembeli.
 export const productDetails = {
+  'bisnis-irt': {
+    headline: 'Pengen punya penghasilan sendiri dari rumah, tapi bingung mulai dari mana?',
+    sub: 'Panduan langkah demi langkah untuk ibu rumah tangga milenial: dari memikirkan produk, cara promosi, hingga dapat pembeli pertama.',
+    benefits: [
+      'Mulai dari nol dengan urutan yang jelas, bukan coba-coba tanpa arah',
+      'Hitungan HPP anti-boncos supaya harga jualmu benar-benar untung',
+      'Skrip chat WhatsApp siap pakai untuk closing tanpa rasa sungkan',
+    ],
+    pains: [
+      'Pengen usaha tapi takut modal habis sebelum ada pembeli',
+      'Bingung memilih produk pertama yang benar-benar laku',
+      'Sudah posting jualan, yang nanya tidak pernah jadi beli',
+      'Uang dapur dan uang usaha tercampur, tidak tahu untung atau rugi',
+    ],
+    solution: 'E-book ini memandu kamu dari mindset dan manajemen waktu ibu sibuk, menemukan dan memvalidasi ide produk dalam 48 jam, menghitung HPP, promosi organik lewat WhatsApp dan video pendek, sampai seni closing dan peta jalan pertumbuhan bisnis — lengkap dengan Checklist Aksi 30 Hari Pertama.',
+    includes: [
+      'Mindset & manajemen waktu ibu sibuk (blok 2–3 jam sehari)',
+      'Rumus ide produk laris + validasi 48 jam lewat Pre-Order',
+      'Simulasi HPP anti-boncos & branding modal HP',
+      'Promosi organik: WhatsApp Business, video Hook–Story–Offer, marketplace',
+      'Skrip closing WhatsApp siap pakai + cara kumpulkan testimoni awal',
+      'Peta jalan pertumbuhan + Checklist Aksi 30 Hari Pertama',
+    ],
+    audience: 'Ibu rumah tangga milenial, pemula yang bingung memilih produk pertama, dan pelaku UMKM rumahan yang ingin merapikan harga jual, promosi, dan alur closing.',
+  },
   'bank-hook': {
     headline: 'Posting tiap hari tapi orang cuma lewat? Masalahnya sering di kalimat pertama.',
     sub: '320+ bank hook siap pakai per niche, plus kalender konten 90 hari, supaya kamu berhenti bengong di depan layar kosong.',
