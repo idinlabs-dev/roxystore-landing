@@ -18,7 +18,7 @@ export const productDetails = {
       'Uang dapur dan uang usaha tercampur, tidak tahu untung atau rugi',
     ],
     solution: 'E-book ini memandu kamu dari mindset dan manajemen waktu ibu sibuk, menemukan dan memvalidasi ide produk dalam 48 jam, menghitung HPP, promosi organik lewat WhatsApp dan video pendek, sampai seni closing dan peta jalan pertumbuhan bisnis — lengkap dengan Checklist Aksi 30 Hari Pertama.',
-    includes: [
+    contents: [
       'Mindset & manajemen waktu ibu sibuk (blok 2–3 jam sehari)',
       'Rumus ide produk laris + validasi 48 jam lewat Pre-Order',
       'Simulasi HPP anti-boncos & branding modal HP',
@@ -26,7 +26,7 @@ export const productDetails = {
       'Skrip closing WhatsApp siap pakai + cara kumpulkan testimoni awal',
       'Peta jalan pertumbuhan + Checklist Aksi 30 Hari Pertama',
     ],
-    audience: 'Ibu rumah tangga milenial, pemula yang bingung memilih produk pertama, dan pelaku UMKM rumahan yang ingin merapikan harga jual, promosi, dan alur closing.',
+    audience: ['Ibu rumah tangga milenial, pemula yang bingung memilih produk pertama, dan pelaku UMKM rumahan yang ingin merapikan harga jual, promosi, dan alur closing.'],
   },
   'bank-hook': {
     headline: 'Posting tiap hari tapi orang cuma lewat? Masalahnya sering di kalimat pertama.',
