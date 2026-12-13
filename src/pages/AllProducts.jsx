@@ -16,7 +16,7 @@ export default function AllProducts() {
     <section className="page-section">
       <a className="back-link" href="#beranda">← Kembali</a>
       <h1>Semua Produk Terbaru</h1>
-      <p className="sub">Sepuluh toolkit RoxyStore untuk seller, UMKM, affiliate, dan pebisnis. Klik detail atau langsung beli lewat Lynk.id.</p>
+      <p className="sub">Sepuluh toolkit RoxyStore untuk seller, UMKM, affiliate, dan pebisnis. Klik Lihat Produk untuk membaca isi lengkapnya, checkout lewat Lynk.id.</p>
       <label className="search-box">
         <span aria-hidden="true">⌕</span>
         <input
